@@ -104,12 +104,87 @@ The four weight controls are for vis 6 weights
 
 SECTION TWO: BUILD YOUR VISUAL ANALYTICS INTERFACE
 
+MULTIPLE VISUALIZATION
+-six linked visualizations that are all interactive and controlled by the controls at the bottom
+COORDINATED INTERACTION
+-implemented the controls at the bottom of the visual analytic system.
+
+MEANINGFUL INTERACTIONS
+-ZOOMING AND PANNING--look at each individual point (zoom, pan through dragging, double click to reset), 
+-TOOL TIPS--tool tips--these are in all interactions, let you see all of the specific data so no guessing.
+-ANALYTICAL TOOLS--ranking visualization, that allows people to see direct computations of aggregated values per line, through filtering and changing importance values
+-FILTERING--allows users to filter up to lines for all visualizations
+-OVERLAY FILTERING--allows user to see demographic info in the map, which can help users understand the interplay between bus arrivals and socio economic indicators, which is one of our research questions
+    --Last three are details on demand (including analytical calculator)
+
+NEW FUNCTIONALITY
+-RANKING CHART, which allows users to rank reliablity based on changing the importance of the four metrics--headway adherence, on time performance, bus bunching, and passenger waiting time irregularity (how long they wait for next bus [see equation])
+    This is particularly immportant because it allows the user to explore the research question, while looking at the metrics most important to them. They do this by change the relative importance (weights) given to these metrics so they can see reliablity based on their own sense of importance of the features. (see extra credit section)
+
+INTEGRATED INTERFACE
+    -Our controls control all visualization
+    -Coherent layout: Most basic to most complex as user moves down the visual analytic system.
+    a) higher level (overview information, like the map) is at top. This gives a basic overview of the bus lines and city, and helps connect users to their geographic surrounds in Chicago, in the most intuitive but basic way
+    b) Next level is the exponential distribution, and the observed headway (horizontal bars). These come next because they begin to introduce metrics of expected next bus time (filtering two lines at a time for direct comparison). The are intended to give users an intial introduction to statistical analysis, namely predicting bus arrivals (exponential) and descriptive stats (Observed Headway).
+    c) Next level, headway imbalance--x and y axis--previous and next. This adds on to the intial statistical analysis by allowing users to being to see the interplay between previous and next buses. Introduces users to the idea of comparing two time periods (previous and next).
+    d) Number of buses meets target comes next. Up to this point, users are principally using interactivity to filter two routes, and use the zoom, pan, and tool tip to explore descriptive stats. Now, users are able to do the same, but build on from the headway imbalance by exploring all lines (or even filtering to two) to get the best sense of which lines have the best performance
+    e) Here we see most sophisticated visualization. Users are able to rank stops based on four metrics. They give their own importance to each, and a such this visualiation is not only the most customizable, but supports the greatest number of hypothesis generation and answer domain questions.
+
+IMPLEMENTATION:
+Done in the github version of Curio
+
+
+
 SECTION THREE: INVESTIGATE YOUR DATA AND REPORT FINDINGS
 
+ANALYTICAL QUESTIONS
+    Going back to domain questions:
+    a) Allowing users to do a direct comparison of lines
+    b) Allowing users to explore reliability based on four metrics
+    c) Allowing users to connect demographic information from map to lines based on metrics to then answer whether or not reliability varies by north south, or east west lines.
+    --THIS ALL TIES BACK TO OUR ORIGINAL RESEARCH QUESTIONS
+    Specifically the system addresses these specific questions:
+    1) Do buses that arrive close to their predicted arrival times necessarily provide regular service intervals for passengers?
+    2) Are the largest reliability problems in the dataset associated with buses running late, or with buses arriving too close together?
+    3) Does service reliability remain consistent across different stops and directions on the same bus route?
+    4) Is there an observable relationship between neighborhood socioeconomic conditions and the reliability of CTA bus service at the stops included in the dataset?
+
+    And these questions all tie back to the some of the original questions the group formulated in Assignment One and Two, which were:
+    1) Where and when do buses appear to bunch together?
+    2) Which locations and routes show larger differences between expected and observed service?
+    3) Which routes or locations have the greatest observed variation in bus spacing?
+    4) How accurately does Ventra predict the arrival of the next bus? (Ranking--parameter punctuality weight)
+
+HOW WE USED VISUAL ANALYTIC SYSTEM / SUPPORTING EVIDENCE TO ANSWER THESE QUESTION AND FINDINGS
+-See readme notes
+
+INTERPRETATION OF FINDINGS AND LIMITATIONS (INCLUDING QUESTIONS THAT COULD NOT BE SUPPORTED BY VISUALIZATION)
+-see readme notes
+--Lack of capturing time, plus limited geographic scope means that some of the policy implications that we wanted users to explore cannot be thoroughly explored in the visualization
+
+
 SECTION FOUR: DOCUMENT THE EVOLUTION OF YOUR PROJECT
+
+    --I have month by month schedule--
+
+    Domain Questions--
+    We were initially too broad, and too optimistic about our ability to cover multiple demographic neighborhoods, and the number of lines that we could.
+        --Time to collect data ran on average 1 hour 15 minutes for five observations--which we did not anticipate
+        --We were able to capture 4 of our 5 domain questions posed in Assignment One.
+    We handled this between Assignment One and Two by restricting our research to a) lines that head N/S or E/W and go through the downtown area. This ensured that the research could at least convey policy implications for those that need to head into the Loop.
+
+    Visualization Design--we started broad. Intially we did not think about linked visualizations. But as we started to think through the nine original sketches, we began to look at patterns that enabled us to link them together. As we changed or removed design choices, we always looked at whether or not a design added more information, and then starting thinking about layout and whether or not each visualization a user encountered added more information and abilities to explore data, with each subsequent visualization becoming more sophisticated (see section two integrated interface)
+    Also, as the group iterated through design choices we knew we wanted to capture geographic information (because it helps anchors users to the surrounds of chicago), distribution data that helps people understand how bus arrival times are distributed by line, and the interplay between previous and next bus times. Beyond that in our initial stage we did know what else to do.
+    Beyond the survey (Assignment Three) we also spoke with frequent CTA users to see what they would want to see in a visualization. They noted that they wanted direct calculations and the ability to explore the features that were important to them when deciding if a busline has reliability. This led to our final visualization in this system "Stop Reliability Ranking", which answers the largest complaint we found when speaking with survey participants (assignment three) and others we spoke with.
+    At every level when including or removing a visualization, we always though about what contributes new insights. Some of our visualizations, like exploring the city (see Assignment One), did little, and while nice were removed.
+    Constantly, the team met, and discussed whether or not each visualization met this criteria. We changed marks and channels, along with overall design, using hand sketches, to help guide us to this final visualization.
+
+    And we spoke with policy makers in Chicago policy makers -- comptroller of the City -- about what they would want to see in a visual analytic system (since the goal is to help not just CTA users but also policy makers). This led us to the "Stop Reliability Ranking" which we created using his imput and from literature (see citations)
 
 SECTION FIVE: DEVELOPMENT PROCESS AND INDIVIDUAL CONTRIBUTIONS
 
 SECTION SIX: EXTRA CREDIT--INTERACTIVE ANALYTICS
+
+    -see Readme for notes
 
 
