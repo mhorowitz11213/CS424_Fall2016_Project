@@ -4,7 +4,7 @@ KAYA (SHAMBHAWI) SHARMA
 
 ASSIGNMENT FOUR: FINDINGS
 
-SECTION ONE: OVERVIEW OF THE FULL VISUAL ANALYTIC SYSTEM:
+SECTION ONE: OVERVIEW OF THE FULL VISUAL ANALYTIC SYSTEM AND BUILD YOUR VISUAL ANALYTIC SYSTEM:
 
 At this point in the project, the group has now produced a unified visual analytic system called "Chicago Bus Reliability, Compare Two Routes". The visualization enables users to interactively examine all routes through a map, use a filter tool to select two routes on all visualizations, and then compare their performance on a variety of metrics, with the user being able to change weighted values in order to rank the bus lines based on the most important metrics for the user.
 Specifically, this visual system was created to help answer the following domain questions, first put forth in Assignment One and later refined in Assignment Two:
@@ -45,22 +45,28 @@ In terms of interactivity:
             -Per capita income
             -Hardship Inded
         Should a user choose ot overlay demographic data, the tool tip will also show: Community Area, demographic data, and poverty measure This helps user better visualization the interplay between bus line reliability and poverty, one of the domain questions the visual analytic system aims to answer (see Section Three).
+There is also a legend that shows bus lines.
+<SCREENSHOT>
 
-             (-Look in Assignment Two Secondary Data census to see the columns)
--Once you overlay demographic data, the tool tip shows: Community Area, Demographic Area, and Selected Poverty Measure
 
-Legend Bus Lines
+2) Title: Predicted Headways + Exponential Model
+This visualization shows the expected expontential distribution of predicted headways allowing users to directly compare two lines. By default it shows lines 8 and 20 but these can be changed using the filter at the bottom of the system.
+The purpose of this visualization is to show the probability density of a bus arriving using time on the x axis and likelihood density on the y.
+In terms of visual encodings:
+    Marks:
+    A) lines showing to selected bus routes
+    Channels:
+    A) Colors of the lines
+    B) x, y coordinates
+Similar to the previous visual, thre is an interactive tooltip that allows users to see the following:
+    A)route
+    B) minutes (binned)
+    C) mean predicted headway
+    D) exponential expected count--a a calculated value that shows the number o headways that are expected in that minute interval (shown in minutes output)
+This visual system is designed to answer domain questions regarding headways/bus spacing, allowing users to see on a probability graph when the next bus on a line should be expected to arrive based on the data collected by the group.
 
-2) Predicted Headways + Exponential Model
-By default shows just two--8 20
-Shows the distribution of exponential distribution of predicted headways.
-Interactive tooltip--(hover over each line) Updates as you move tool tip along the line
-    route
-    minutes (binned)
-    mean predicted headway
-    exponential expected count--expected number of headways in a the minute interval (shown in minutes output)
+3) Title: Observed Headway Comparison
 
-3) Observed Headway Comparison
 By default just two routes -- 8 and 20
 Shows the comparison of two lines. Bins heaways in five minute intervals and shows how many observations from each of those two lines falls in that interval.
 Interactive tooltip--
