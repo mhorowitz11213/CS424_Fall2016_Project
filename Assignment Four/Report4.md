@@ -8,9 +8,12 @@ SECTION ONE: OVERVIEW OF THE FULL VISUAL ANALYTIC SYSTEM:
 
 At this point in the project, the group has now produced a unified visual analytic system called "Chicago Bus Reliability, Compare Two Routes". The visualization enables users to interactively examine all routes through a map, use a filter tool to select two routes on all visualizations, and then compare their performance on a variety of metrics, with the user being able to change weighted values in order to rank the bus lines based on the most important metrics for the user.
 Specifically, this visual system was created to help answer the following domain questions, first put forth in Assignment One and later refined in Assignment Two:
-    
+    1) Where and when do buses appear to bunch together?
+    2) Which locations and routes show larger differences between expected and observed service?
+    3) Which routes or locations have the greatest observed variation in bus spacing?
+    4) How accurately does Ventra predict the arrival of the next bus? (Ranking--parameter punctuality weight)
 
-All of this is done through 6 dynamically connected visualizations, which are examined in further detail below: 
+These questions, along with the ability fo rusers to explore CTA bus reliability has been made available through the group's visual analytics system which deploys 6 dynamically connected visualizations, which are examined in further detail below: 
 
 Visalizations: 
 
