@@ -67,9 +67,18 @@ This visual system is designed to answer domain questions regarding headways/bus
 
 <SCREENSHOT>
 3) Title: Observed Headway Comparison
-This visualization shows minutes on the x axis and number of obersvations on the y axis, with lines appearing in an x axis (minute bin) at the height (y axis) corresponding to number of observed counts of bus headways within a given minute interval. Similar to the previous visual, two lines are explored a time to visual see the differences in bus arrival times. By default, lines 8 and 20 are shown, but using the interactive selector at the bottom of the system allows users to filter different lines.
+This visualization shows minutes on the x axis and number of observations on the y axis, with lines appearing in an x axis (minute bin) at the height (y axis) corresponding to number of observed counts of bus headways within a given minute interval, on a line by line basis. Similar to the previous visual, lines are explored at a time to visual see the differences in bus arrival times. By default, lines 8 and 20 are shown, but using the interactive selector at the bottom of the system allows users to filter different lines.
 For visual encodings:
-    Marks:
+    Marks: 
+    A) lines showing that counts were observed in the requisite (minute, count) bin.
+    Channels: 
+    A) x, y coordinates
+    B) colors to differentiate the  lines
+Similarly, a legend is provided showing the different bus lines and their colors
+This visual is designed to help answer the domain question regarding headway frequency. It helps users visualize the discrete distribution of headways, adding further insights than was displayed in the previous exponetial distribution visual.
+
+
+
     A)Lines that denote headways
     Channels:
 
