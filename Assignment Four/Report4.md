@@ -76,31 +76,17 @@ For visual encodings:
     B) colors to differentiate the  lines
 Similarly, a legend is provided showing the different bus lines and their colors
 This visual is designed to help answer the domain question regarding headway frequency. It helps users visualize the discrete distribution of headways, adding further insights than was displayed in the previous exponetial distribution visual.
+<SCREENSHOT>
 
-
-
-    A)Lines that denote headways
+4) Title: Headway Imbalance and Bunching Dignostic
+This visualization displays the interaction between previous bus times, and actual next bus times, with a dotted y=x line indicating that there is no bunching (bunching happens when buses come too early thus are too close to previous buses, or too late and are too close to the next bus). This visualization allows users to compare two lines at a time to see if bunching happens on either line. Similar to the other visuals, By default this graph shows two routes 8 and 20 but like all other visuals, the lines can be changed using the interactive selector at the bottom of the system. This visualization builds on from visual selected for the survey deployed in Assignment Three.
+Visual Encodings:
+    Marks
+    A) Circles which show individal bus arrival observationss
     Channels:
-
-
-By default just two routes -- 8 and 20
-Shows the comparison of two lines. Bins heaways in five minute intervals and shows how many observations from each of those two lines falls in that interval.
-Interactive tooltip--
-    Route
-    Bin start at (minute)--
-    Observations -- total number of observations in that five minute bin
-Color the two lines one color for each
-
-Legend--Bus Lines
-
-4) Headway Imbalance and Bunching Dignostic
-By default shows two routes--8 and 20
-(VIS FROM OUR SURVEY ASSIGNMENT THREE)
-Previous Headway x axis
-Actual Next on y axis
-Two bus lines as circles--all open circles
-Two colors one for each line
-Interactive Tool Tip
+    A) the x y coordinate system with the x axis representing previous bus time and the y representing the actual next bus time
+    B) color, each cirle is colored based on bus line.
+This visual also supports an interactive tool tip that shows:
     Observed ID --observation number
     Route--Route of Line you hovered over
     Direction
@@ -108,9 +94,12 @@ Interactive Tool Tip
     Previous gap (min)
     Actual Next gap (min)
     Comments: Displays if there are comments
-Legend for all bus lines for ease
+Legend for all bus lines is displayed to ensure that detecting the two lines can be done with ease of use
+The purpose of this visualization is to help users answer any domain questions related to bus bunching
 
-5) 10-Minute Headway Target by Stop
+
+5) Title: 10-Minute Headway Target by Stop
+This visualization shows 
     By default shows all lines by stops
     X axis is number of buses
     Changed this to a horizontal bar chart
