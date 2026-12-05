@@ -99,17 +99,23 @@ The purpose of this visualization is to help users answer any domain questions r
 
 
 5) Title: 10-Minute Headway Target by Stop
-This visualization shows 
-    By default shows all lines by stops
-    X axis is number of buses
-    Changed this to a horizontal bar chart
-    Shows each line and stop, shows number of buses that met 10 minute headway in green, and number that did not in red
-    Interactive Tool Tip:
-        Route/Stop Direction:
-        Status--Met target (if you hover over green) Missed target (if you hover over red)
-        Number of buses--count if your tool tip is over green met target, red is number missed target
+This visualization shows the count by line and their associated stops of buses that arrived within the 10 minute target headway that the Chicago Transit Authority set for itself (see Assignment One). The horizontal bar chart denotes each stop/line and each bar splits between green section--the number of buses that met the 10 minute headway--and red section the number of buses that did not meet the headway.
+Visual Encodings:
+    Marks
+    A) Bars in a bar chart
+    Channels
+    A) Green color denotes w/in 10 minutes, red color denotes more than 10 minute delay
+    B) X axis--count; y axis is the bus stop/line
+Interactive Tool Tip is also incldued which shows:
+     Route/Stop Direction:
+     Status--Met target (if you hover over green) Missed target (if you hover over red)
+     Number of buses--count if your tool tip is over green met target, red is number missed target
+The purpose of this visualization is directly help users answer the question about observed vs expected service, with the expected service referring to the 10 minute headways the CTA promises.
+A legend is also provided denoted the meanings behind the colors.
+<SCREENSHOT>
+
     
-6) Stop Reliability Ranking
+6) Title: Stop Reliability Ranking
     --NOTE IN ASSIGNMENT THREE--USERS WANTED A CALULATOR. AFTER MAKING THIS VIS WE TESTED IT WITH SOME FRIENDS AND THEY FELT PUTTING THE CALCULATOR HERE WORKED BETTER
 
     By default shows all lines and stops
