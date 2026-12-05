@@ -111,11 +111,19 @@ Interactive Tool Tip is also incldued which shows:
      Status--Met target (if you hover over green) Missed target (if you hover over red)
      Number of buses--count if your tool tip is over green met target, red is number missed target
 The purpose of this visualization is directly help users answer the question about observed vs expected service, with the expected service referring to the 10 minute headways the CTA promises.
-A legend is also provided denoted the meanings behind the colors.
+A legend is also provided denoted the meanings behind the colors and lines can be filtered out using the interactive drop down located at the bottom of the system.
 <SCREENSHOT>
 
     
 6) Title: Stop Reliability Ranking
+This visualization helps users answer all four domain questions, ranking the reliability of bus lines --at a specific stop-- while putting the user in control. The graph is a horizontal bar chart, with an x axis that shows a  that is color coded based on Namely, this  visualization was created to enable the user to change weighted parameters, so that users could increase or decrease the importance of a metric, creating a custom ranking that that allows users to see a ranking based on metrics most important to them.
+Specifically, users are asked to assign a weight to the following metrics:
+    -Headway Regularity
+    -Punctuality
+    -Bus Bunching
+    -Passenger wait time
+whose weights sum to one and can be dynamically changed by the user. Once changed, the chart auto updates with a new ranking.
+
     --NOTE IN ASSIGNMENT THREE--USERS WANTED A CALULATOR. AFTER MAKING THIS VIS WE TESTED IT WITH SOME FRIENDS AND THEY FELT PUTTING THE CALCULATOR HERE WORKED BETTER
 
     By default shows all lines and stops
