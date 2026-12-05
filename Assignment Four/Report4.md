@@ -6,13 +6,25 @@ ASSIGNMENT FOUR: FINDINGS
 
 SECTION ONE: OVERVIEW OF THE FULL VISUAL ANALYTIC SYSTEM:
 
-Title of Analytic System: Chicago Bus Reliability Compare Two Routes
+At this point in the project, the group has now produced a unified visual analytic system called "Chicago Bus Reliability, Compare Two Routes". The visualization enables users to interactively examine all routes through a map, use a filter tool to select two routes on all visualizations, and then compare their performance on a variety of metrics, with the user being able to change weighted values in order to rank the bus lines based on the most important metrics for the user.
+All of this is done through 6 dynamically connected visualizations, which are examined in further detail below: 
 
-Overall Dynamic Filters:
-
+Visalizations: 
 
 1) Title: Chicago CTA Bus Routes
-By default shows all lines, you can select lines by clicking or using filter at bottom
+This visualization by default shows all bus lines. You can examine each line, by clicking the line to explore more detail. In addition, you can filter up to two lines at a time using the filters at the bottom of the visual display.
+This visual encodings used for this visualization are: 
+    Marks:
+    A) Chicago map
+    B) Bus lines
+    C) Bus stops as circles
+    Channels:
+    A) Color of bus lines
+    B) Color of stops
+    C) Coordinate system of Chicago map
+    D) Color hue for interactive demographic information (see below)
+In terms of interactivity:
+    A) 
 Map of Chicago--bus lines with color, bus stops same color, tool tip with hover (shows stop information:
 -Route ID
 -Stop Id
