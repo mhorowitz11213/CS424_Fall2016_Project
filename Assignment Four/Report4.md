@@ -7,6 +7,9 @@ ASSIGNMENT FOUR: FINDINGS
 SECTION ONE: OVERVIEW OF THE FULL VISUAL ANALYTIC SYSTEM:
 
 At this point in the project, the group has now produced a unified visual analytic system called "Chicago Bus Reliability, Compare Two Routes". The visualization enables users to interactively examine all routes through a map, use a filter tool to select two routes on all visualizations, and then compare their performance on a variety of metrics, with the user being able to change weighted values in order to rank the bus lines based on the most important metrics for the user.
+Specifically, this visual system was created to help answer the following domain questions, first put forth in Assignment One and later refined in Assignment Two:
+    
+
 All of this is done through 6 dynamically connected visualizations, which are examined in further detail below: 
 
 Visalizations: 
@@ -24,15 +27,23 @@ This visual encodings used for this visualization are:
     C) Coordinate system of Chicago map
     D) Color hue for interactive demographic information (see below)
 In terms of interactivity:
-    A) 
-Map of Chicago--bus lines with color, bus stops same color, tool tip with hover (shows stop information:
--Route ID
--Stop Id
--CTA Stop ID
--Intersection/Stop Name
-Direction
-Observation Number
-Interactive-you can overlay demographic data-->Census Data (-Look in Assignment Two Secondary Data census to see the columns)
+    A) Clicking a line or stop allows users to filter that line
+    B) A tooltip allows users to hover over line and display:
+            -Route ID
+            -Stop Id
+            -CTA Stop ID
+            -Intersection/Stop Name
+    C) Furthermore, there is the ability at the vottom of the visualization to overlay demographic data, provided by the City of Chicago called "Census Data - Select socioeconomic indicators in Chicago, 2008-2012" (Assignment Two):
+            -Community zone
+            -Percent of Housing Crowded
+            -Percent of Households below Poverty
+            -Percent aged 25+ without a high school diploma
+            -Percent Aged Under 18, Over 64 Census Data
+            -Per capita income
+            -Hardship Inded
+        Should a user choose ot overlay demographic data, the tool tip will also show: Community Area, demographic data, and poverty measure This helps user better visualization the interplay between bus line reliability and poverty, one of the domain questions the visual analytic system aims to answer (see Section Three).
+
+             (-Look in Assignment Two Secondary Data census to see the columns)
 -Once you overlay demographic data, the tool tip shows: Community Area, Demographic Area, and Selected Poverty Measure
 
 Legend Bus Lines
