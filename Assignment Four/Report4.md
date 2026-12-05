@@ -58,14 +58,21 @@ In terms of visual encodings:
     Channels:
     A) Colors of the lines
     B) x, y coordinates
-Similar to the previous visual, thre is an interactive tooltip that allows users to see the following:
+Similar to the previous visual, there is an interactive tooltip that allows users to see the following:
     A)route
     B) minutes (binned)
     C) mean predicted headway
     D) exponential expected count--a a calculated value that shows the number o headways that are expected in that minute interval (shown in minutes output)
 This visual system is designed to answer domain questions regarding headways/bus spacing, allowing users to see on a probability graph when the next bus on a line should be expected to arrive based on the data collected by the group.
 
+<SCREENSHOT>
 3) Title: Observed Headway Comparison
+This visualization shows minutes on the x axis and number of obersvations on the y axis, with lines appearing in an x axis (minute bin) at the height (y axis) corresponding to number of observed counts of bus headways within a given minute interval. Similar to the previous visual, two lines are explored a time to visual see the differences in bus arrival times. By default, lines 8 and 20 are shown, but using the interactive selector at the bottom of the system allows users to filter different lines.
+For visual encodings:
+    Marks:
+    A)Lines that denote headways
+    Channels:
+
 
 By default just two routes -- 8 and 20
 Shows the comparison of two lines. Bins heaways in five minute intervals and shows how many observations from each of those two lines falls in that interval.
