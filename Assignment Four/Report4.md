@@ -298,7 +298,7 @@ Further Limitations:
 Given the time period in which data could be collected, and given the nearly hour and half it takes to collect 5-8 observations, the dataset used in this visual system is still too small. In particular, the group hoped to also look at time patterns, especially given the role rush hour might play, since each bus line selected is part a network that moves passengers into the Loop. Similarly, the group was unable to collect observations from enough lines, and as such domain questions related to demographics, especially reliability differences between NS and EW buses cannot be fully confirmed without greater geographic spread of data points. The data collected and presented up to now is the best most robust dataset that could be collected given logistical constraints on members.
 
 SECTION THREE: DOCUMENT THE EVOLUTION OF YOUR PROJECT
-
+ 
 
 
 
