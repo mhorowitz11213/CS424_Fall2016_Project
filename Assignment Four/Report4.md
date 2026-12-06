@@ -245,6 +245,8 @@ These domain questions and tasks were combined to create a final set of research
     2) Are the largest reliability problems in the dataset associated with buses running late, or with buses arriving too close together?
     3) Does service reliability remain consistent across different stops and directions on the same bus route?
     4) Is there an observable relationship between neighborhood socioeconomic conditions and the reliability of CTA bus service at the stops included in the dataset?
+
+    
 ANALYTICAL PROCESS
 
 Question One:
