@@ -245,7 +245,7 @@ These domain questions and tasks were combined to create a final set of research
     2) Are the largest reliability problems in the dataset associated with buses running late, or with buses arriving too close together?
     3) Does service reliability remain consistent across different stops and directions on the same bus route?
     4) Is there an observable relationship between neighborhood socioeconomic conditions and the reliability of CTA bus service at the stops included in the dataset?
-
+ANALYTICAL PROCESS
 
 Question One:
 In regards to quesion 1, the group decided to examine a few specific stops to see if on time arrivals really indicate regular service, or if there is a high level of bunching. For this quesion, 900 W Taylor was the stop examined. At 900 W Taylor, Route 157 eastbound showed a pronounced bunching pattern even though the observed buses arrived close to their predicted arrival times. The observations show three buses arriving within approximately four minutes, followed by a 20-minute gap. The comments recorded alongside these observations also describe closely spaced buses and a subsequent service gap. Furthermore, stops in the loop at Clark and Washington and LaSalle and Madison corresponding to Route 56 also showed signs of on time arrivals and bunching.
