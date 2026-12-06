@@ -177,7 +177,7 @@ passenger wait time weight, sliders that allow users to decrease or increase imp
 Multiple Visualization:
 This visual analytic system supports six linked interactive visualizations, controlled by the Interactive controls. Each image builds on the next visualization to allow users to both answer all domain questions and explore reliability (see Section Two).
 
-Coordinated Interaction>
+Coordinated Interaction:
 By using the interactive controls at the bottom, all visualizations filter similarly, ensuring that a user can compare two lines easily across the multiple visualizations making it easy to answer domain questions and calculate metrics.
 
 Meaningful Interactions:
@@ -193,31 +193,24 @@ New Functionality
 For this assignment, the group added the ranking chart, visualization 6. This chart is key not only because it allows users to explore reliability based on a weighted importance of the four metrics, headway regularity, punctuality, bus bunching, and passenger wait time, but it also calculates the mean and median values which are displayed via the tool tip. This is key because findings from the survey in Assignment Three showed users struggled to calculate these values when shown Visualization 4, the visualization tested in Assignment Three, especially when there are outliers. From the results of the survey with users, the group wanted to add fields in that calculated these metrics. After discussing this with some participants, rather than put a calculator in Visualization 4, the group decided to add it to Visualization 6, so that visualization 4 remained a simple scatter plot that showed distributions of bus bunching, while Visualization 6 could act not only as an ranking tool, but as a full analytic tool also.
 <SCREENSHOT WITH TOOLTIPS> 
 
+Integrated Interface:
+As noted before, there are two main aspects to the visual system that support full integration:
+1) All interactivity is fully controlled by the interactive controls at the bottom of the visual system
+2) Coherent Layout. When creating the visualization, the group's goal was to not only have six visualizations but to have six visualizations that each answered a specific aspect of the four domain questions, and to be organized in a way that supports users exploring the data, from overview to indepth. In particular, the system has been organized:
+    a) Start with higher level overview information. In our system, this is the map visualization, which has been placed at the top so that users start with the visual. The map gives a basic overview of the bus lines and city, and helps connect users to their geographic surrounds in Chicago, in the most intuitive but basic way. It allows users who are familiar with the city to explore bus lines in an environment they understand, while thos unfamiliar with the city can explore bus lines and socioeconomic data to learn more about the city and the geography the bus lines travel through.
+    b) At the Next level down on the visualization are Visualizations 2 and 3, the exponential distribution and the observed headway (horizontal bars) visuals. These come next because they begin to introduce metrics of expected next bus time (filtering two lines at a time for direct comparison), and show basic distributions, that do not require heavy observance of the data. They are intended to give users an intial introduction to statistical analysis, namely predicting bus arrivals (exponential) and descriptive stats (Observed Headway).
+    c) On the next row, Visualization 4, the Headway Imbalance--x and y axis--previous and next visualization is shown. This adds on to the intial statistical analysis by allowing users to see the interplay between previous and next buses. Introduces users to the idea of comparing two time periods (previous and next), and can filter data. While this visualization does not allow for direct computation, as the group wanted the focus of it to be solely on looking at and gaining insights into distributions, it does introduce the user to comparing distributions that are more complex, as the scatter plot shows individual observations, whereas the previous visualizations showed aggregated data.
+    d) Next, the number of buses that meets the 10 minute target is displayed. Up to this point, users are principally using interactivity to filter two routes, and use the zoom, pan, and tool tip to explore descriptive stats. Now, users are able to do the same, but build on from the headway imbalance by exploring all lines (or even filtering to two) to get the best sense of which lines have the best performance. Metrics are introduced, in this case the ten minute target.
+    e) Finally the user gets to the bottom of the system and sees visualization 6, the stop reliability ranking. Here the user works with the most sophisticated visualization. Users are able to rank stops based on four metrics. They give their own importance to each, and a such this visualiation is not only the most customizable, but supports the greatest number of hypothesis generation and answer domain questions. In addition, caluclations such as mean and median can be created based on user filtering, thus introducing users to the most interactive visualization in the entire visual analytic system.
+
+Implementation:
+The visualizations were coded and can be run through the GitHub version of Curio.
+
+SECTION TWO: INVESTIGATE YOUR DATA AND REPORT FINDINGS
+
+For this section, the group referred back to the original domain questions, and began to work through the visualizations. When 
 
 
-
-
-NEW FUNCTIONALITY
--RANKING CHART, which allows users to rank reliablity based on changing the importance of the four metrics--headway adherence, on time performance, bus bunching, and passenger waiting time irregularity (how long they wait for next bus [see equation])
-    This is particularly immportant because it allows the user to explore the research question, while looking at the metrics most important to them. They do this by change the relative importance (weights) given to these metrics so they can see reliablity based on their own sense of importance of the features. (see extra credit section)
-
-----NOTE IN ASSIGNMENT THREE--USERS WANTED A CALULATOR. AFTER MAKING THIS VIS WE TESTED IT WITH SOME FRIENDS AND THEY FELT PUTTING THE CALCULATOR HERE WORKED BETTER
-
-INTEGRATED INTERFACE
-    -Our controls control all visualization
-    -Coherent layout: Most basic to most complex as user moves down the visual analytic system.
-    a) higher level (overview information, like the map) is at top. This gives a basic overview of the bus lines and city, and helps connect users to their geographic surrounds in Chicago, in the most intuitive but basic way
-    b) Next level is the exponential distribution, and the observed headway (horizontal bars). These come next because they begin to introduce metrics of expected next bus time (filtering two lines at a time for direct comparison). The are intended to give users an intial introduction to statistical analysis, namely predicting bus arrivals (exponential) and descriptive stats (Observed Headway).
-    c) Next level, headway imbalance--x and y axis--previous and next. This adds on to the intial statistical analysis by allowing users to being to see the interplay between previous and next buses. Introduces users to the idea of comparing two time periods (previous and next).
-    d) Number of buses meets target comes next. Up to this point, users are principally using interactivity to filter two routes, and use the zoom, pan, and tool tip to explore descriptive stats. Now, users are able to do the same, but build on from the headway imbalance by exploring all lines (or even filtering to two) to get the best sense of which lines have the best performance
-    e) Here we see most sophisticated visualization. Users are able to rank stops based on four metrics. They give their own importance to each, and a such this visualiation is not only the most customizable, but supports the greatest number of hypothesis generation and answer domain questions.
-
-IMPLEMENTATION:
-Done in the github version of Curio
-
-
-
-SECTION THREE: INVESTIGATE YOUR DATA AND REPORT FINDINGS
 
 ANALYTICAL QUESTIONS
     Going back to domain questions:
