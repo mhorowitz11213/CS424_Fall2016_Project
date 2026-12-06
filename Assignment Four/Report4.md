@@ -123,6 +123,34 @@ Specifically, users are asked to assign a weight to the following metrics:
     -Bus Bunching
     -Passenger wait time
 whose weights sum to one and can be dynamically changed by the user. Once changed, the chart auto updates with a new ranking.
+Visual Encodings:
+    Marks:
+    1) Bars
+    Channels:
+    1) Colors, for routes that are in a high ranking (score greater or equal than 70) given green, greater than or equal to 40 (yellow) and all others red.
+    2) X & Y axis, X is the ranking (see new functionality for discussion of formula), and Y are the individual stops.
+    3) Size of bars which corresponds to rankings
+Interactivity:
+    1) Interactive Tool Tip:
+        Route Stop and Direction
+        CTA Stop ID
+        Rank (of all the stops)--ranks the order of the reliablity
+        Reliability Score
+        Observations--number of buses observed to get this score
+        Average actual headway
+        Average predicted headway
+        Longest actual headway
+        Late buses
+        Early buses
+        On time buses
+        Bunched Headways
+        Average Delay vs prediction
+        Worst Delay
+        Headway TCQSM--"Transit Capacity and Quality of Service Manual" 
+
+This visualization also includes a legend showing the scores "High", "Moderate", and "Low".
+The purpose of this visualization is to help answer all domain questions while making the answer as customizable to  the user. If users care more
+
 
     --NOTE IN ASSIGNMENT THREE--USERS WANTED A CALULATOR. AFTER MAKING THIS VIS WE TESTED IT WITH SOME FRIENDS AND THEY FELT PUTTING THE CALCULATOR HERE WORKED BETTER
 
