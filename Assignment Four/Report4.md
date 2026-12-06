@@ -310,49 +310,118 @@ SECTION THREE: DOCUMENT THE EVOLUTION OF YOUR PROJECT
  Data collection continued, but only on bus lines that followed a NS or EW trajectory and went into the loop. The team collected data up until late October, just around the time Assignment Two was due; the team recorded 102 records.
  At this time, Matt and Kaya began looking for secondary data to support the map visualization, finding that City of Chicago produced census data worked best for this visualization. 
  Data cleaning then began and was wrapped up by October 18, with any missing values handled so that the data could be put into the intial visualizations created.
- Data exploration was also conducted to determine any skewed or missing data, distributions including 
+ Data exploration was also conducted to determine any skewed or missing data, distributions and measures of uncertainty that might need to be accounted for.
+ Finally, visualizations using Vega-Lite were created. The group decided to implement:
+     -the map visualization, the exponential distribution visualization, and observed headway comparison visualiztion that were drawn in Assignment One, as these visualizations each focused on different tasks--map for explore, the exponential distributions for quick calculations, and the compare headways for basic calculations.
+     -the map visualization with Actual versus predicted graph created in Assignment One. This was created to enable users to accomplish more complex calcuations.
+     -headway imbalance and bunching diagnostic, sketched in assignment one, whose purpose was to suport more complex calculations
+  And in Vega-Lite these three sketches were iterated into a final system presented in the markdown.
+NOVEMBER:
+Starting in early November, the group began to empanel a survey to test if interactivity was needed. Pre-pilots were conducted two see if there was a visualization that should be tested and what features could be tested. After this phase it was decided that testing the Compare Headways Dignostic would be the visualization to test interactivity, as the group believed that calculations such as mean values cannot be completed on a static visualization. A pilot was conducted to test the survey and then 11 respondents took it. As noted in report 3, based on results, the team realized that interactivity was not enough and that a calculator of some kind would be needed.
+With all these in mind, the final visual system was created, with calculations added to Visual 6.
+DECEMBER:
+The final codes were done in Curio and the visual system was created.
 
+In addition to the timeline above, this project was done iteratively with thought going into whether or not a component added value to the overall system with a focus on answering the domain questions.
 
+Domain Questions:
+In terms of the domain questions, the team's first draft was too broad and too optimistic, especially regarding our ability to cover multiple demographic neighborhoods, and the number of lines that we could. Time to collect data ran on average 1 hour 15 minutes for five observations, though often longer, something the group did not anticipate. As such, domain questions were continuously refined to allign with the data the team was actually able to observe, and the group was able to capture observed points for 4 out of the five original data points, as the time variation was too difficult to observe. Also give the time it took to capture the data, domain questions had to be constrained to lines that head N/S or E/W and go through the downtown area. This ensured that the research could at least convey policy implications for those that need to head into the Loop.
 
+Iterative Design:
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-SECTION THREE: DOCUMENT THE EVOLUTION OF YOUR PROJECT
-
-    --I have month by month schedule--
-
-    Domain Questions--
-    We were initially too broad, and too optimistic about our ability to cover multiple demographic neighborhoods, and the number of lines that we could.
-        --Time to collect data ran on average 1 hour 15 minutes for five observations--which we did not anticipate
-        --We were able to capture 4 of our 5 domain questions posed in Assignment One.
-    We handled this between Assignment One and Two by restricting our research to a) lines that head N/S or E/W and go through the downtown area. This ensured that the research could at least convey policy implications for those that need to head into the Loop.
-
-    Visualization Design--we started broad. Intially we did not think about linked visualizations. But as we started to think through the nine original sketches, we began to look at patterns that enabled us to link them together. As we changed or removed design choices, we always looked at whether or not a design added more information, and then starting thinking about layout and whether or not each visualization a user encountered added more information and abilities to explore data, with each subsequent visualization becoming more sophisticated (see section two integrated interface)
-    Also, as the group iterated through design choices we knew we wanted to capture geographic information (because it helps anchors users to the surrounds of chicago), distribution data that helps people understand how bus arrival times are distributed by line, and the interplay between previous and next bus times. Beyond that in our initial stage we did know what else to do.
-    Beyond the survey (Assignment Three) we also spoke with frequent CTA users to see what they would want to see in a visualization. They noted that they wanted direct calculations and the ability to explore the features that were important to them when deciding if a busline has reliability. This led to our final visualization in this system "Stop Reliability Ranking", which answers the largest complaint we found when speaking with survey participants (assignment three) and others we spoke with.
-    At every level when including or removing a visualization, we always though about what contributes new insights. Some of our visualizations, like exploring the city (see Assignment One), did little, and while nice were removed.
-    Constantly, the team met, and discussed whether or not each visualization met this criteria. We changed marks and channels, along with overall design, using hand sketches, to help guide us to this final visualization.
-
-    And we spoke with policy makers in Chicago policy makers -- comptroller of the City -- about what they would want to see in a visual analytic system (since the goal is to help not just CTA users but also policy makers). This led us to the "Stop Reliability Ranking" which we created using his imput and from literature (see citations)
+In terms of the visualization design, the group started broad. Intially the group did not think about linked visualizations. But as members started to think through the nine original sketches, patterns were detected that enabled us to link them together. As the team changed or removed design choices, members were always looking at whether or not a design added more information, and then starting thinking about layout and whether or not each visualization a user encountered added more information and abilities to explore data, with each subsequent visualization becoming more sophisticated (see section two integrated interface)
+Also, as the group iterated through design choices members knew they wanted to capture geographic information because it helps anchor users to the surroundings of chicago, distribution data that helps people understand how bus arrival times are distributed by line, and the interplay between previous and next bus times. Beyond that in the initial stage the group did not know what else to do.
+Beyond the survey (Assignment Three) the also spoke with frequent CTA users to see what they would want to see in a visualization. They noted that they wanted direct calculations and the ability to explore the features that were important to them when deciding if a busline has reliability, while also being easy to work with. This led to the final visualization in this system "Stop Reliability Ranking", which answers the largest complaint we found when speaking with survey participants (assignment three) and others the team spoke with.
+At every level when including or removing a visualization, the team always though about what contributes new insights. Some of the visualizations, like exploring the city (see Assignment One), did little, and while nice were removed.
+Constantly, the team met, and discussed whether or not each visualization met this criteria. During sketching, the team changed marks and channels, along with overall design, using hand sketches, to help guide us to this final visualization.
+Finally, journals were read to anchor the research.
 
 SECTION FOUR: DEVELOPMENT PROCESS AND INDIVIDUAL CONTRIBUTIONS
 
+
+
 SECTION FIVE: EXTRA CREDIT--INTERACTIVE ANALYTICS
 
-    -see Readme for notes
+    SECTION 5: Advanced Analytics or AI Integration Analytical objective
+
+The advanced analytics feature introduces an interactive, weighted reliability model that allows users to investigate how different definitions of bus service quality affect the reliability rankings of Chicago CTA bus stops.
+
+The feature addresses the question: How sensitive are bus-stop reliability rankings to different definitions of service quality?
+
+Rather than assuming that all dimensions of reliability are equally important, users can adjust the relative importance of four dimensions: headway regularity, on-time performance, bus bunching, and passenger waiting time.
+
+Implementation
+
+The feature was implemented directly within the existing Vega-Lite specification in Curio.
+
+Four interactive range sliders were added using Vega-Lite parameter bindings. Each slider controls the relative importance of one reliability dimension.
+
+The underlying component scores were already calculated in the existing analytical pipeline. These include:
+
+-- Headway regularity, based on variability in observed versus predicted headways.
+
+-- On-time performance, based on the proportion of observations within the accepted arrival window.
+
+-- Bus bunching, based on the proportion of observed headways that are not two minutes or less.
+
+-- Passenger waiting time, based on estimated waiting-time inflation caused by irregular headways.
+
+The four component scores are combined using a normalized weighted-average formula to produce an overall reliability score between 0 and 100.
+
+The weights are normalized by their sum, meaning that users can independently adjust the sliders while the model automatically calculates their relative contributions.
+
+Whenever a slider changes, Vega-Lite recalculates the overall reliability scores. The stop rankings and reliability classifications are consequently updated.
+
+The existing reliability categories are retained: High (70 or above), Moderate (40–69), and Low (below 40).
+
+Analytical example: Bunching-focused reliability
+
+To demonstrate the feature, two analytical scenarios can be compared.
+
+In the baseline scenario, all four dimensions receive equal importance (25% each).
+
+In the second scenario, bus bunching receives greater importance: regularity 15%, punctuality 15%, bunching 50%, and passenger waiting time 20%.
+
+This comparison investigates whether stops with frequent bunching receive substantially different reliability ratings when bunching is prioritized.
+
+Route 66 Grand and Kingsbury (Westbound) provides an example of a poorly performing stop in the baseline analysis, with an overall reliability score of 16.7.
+
+Its component-level metrics can be examined to understand how bunching contributes to its overall rating.
+
+Comparing the two scenarios makes it possible to identify stops whose reliability classifications remain consistently poor and stops whose rankings are more sensitive to the selected weights.
+
+Usefulness
+
+The feature allows users to explore alternative definitions of transit reliability without modifying the underlying observations.
+
+It exposes trade-offs between different dimensions of service quality that would otherwise be hidden by a single fixed composite score.
+
+It also supports stakeholder-oriented analysis. For example, a passenger-focused assessment may prioritize waiting time, whereas an operational assessment may assign greater importance to bunching and headway regularity.
+
+The feature therefore turns the reliability ranking into an interactive analytical model rather than a static visualization.
+
+Scenario A: Equal weighting (25% each) We assume that all four dimensions of reliability are equally important. The resulting reliability scores and classifications are as follows:
+<SCREENSHOT>
+
+Scenario B: Bunching-focused weighting (15%, 15%, 50%, 20%) We assume that bus bunching is the most important dimension of reliability. The resulting reliability scores and classifications are as follows:
+<SCREENSHOT>
+This comparison shows that Route 66 Grand and Kingsbury (Westbound) remains the lowest-ranked stop in both scenarios, but its score decreases further when bunching is prioritized. Other stops may also shift in ranking depending on how their component scores align with the selected weights.
+
+Limitations
+
+The selection of weights is subjective and may differ depending on stakeholder priorities.
+
+The dataset contains relatively few observations for some route-stop-direction groups, limiting the reliability and generalizability of individual scores.
+
+The analysis reflects the available observation period and does not necessarily represent long-term service performance.
+
+Composite scores can conceal differences between individual reliability dimensions, so component-level metrics should also be examined.
+
+Adjusting weights changes the evaluation of existing observations; it does not predict future bus performance or simulate changes to actual CTA service.
+
+The scoring thresholds and reliability categories are project-defined rather than official CTA classifications.
+
+Overall, the interactive reliability model enables sensitivity analysis of CTA bus service quality by allowing users to explore how different operational and passenger-oriented priorities influence the evaluation and ranking of bus stops.
 
 REFERENCES:
 The secondary data comes from: Mobility Database (2026), Available at: https://mobilitydatabase.org/feeds/gtfs/mdb-389 Tuesday September 15 ,2026
