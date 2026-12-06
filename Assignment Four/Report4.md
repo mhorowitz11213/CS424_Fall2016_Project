@@ -352,37 +352,24 @@ SECTION FIVE: EXTRA CREDIT--ADVANCED INTERACTIVE ANALYTICS
 The interactive advanced analytics used in this visual system comes from Visual 6. This visualization introduces an interactive, weighted reliability model that allows users to investigate how different definitions of bus service quality affect the reliability rankings of Chicago CTA bus stops. The feature addresses the question: How sensitive are bus-stop reliability rankings to different definitions of service quality? As mentioned in Section One, the key aspect to this visualization is that it allows users to control the dimensions of reliablity that are of importance, thus giving users a more custom rankign of reliability. Specifically, the features users can weight include: Headway regularity, based on variability in observed versus predicted headways, On-time performance, based on the proportion of observations within the accepted arrival window, Bus bunching, based on the proportion of observed headways that are not two minutes or less, Passenger waiting time, based on estimated waiting-time inflation caused by irregular headways. These scores are run by 4 interactive range sliders were added using Vega-Lite parameter bindings. Each slider controls the relative importance of one reliability dimension, with these scores normalized between 0-100. And since these weights are normalzied by their sum, users can independly adjust the sliders while the model autmoatically calculates their relative contributions, and the other weights are adjusted as well. Finally these scores are classified as follows: 70 + high level of reliability, 40- 69, moderate level of reliability, less than 40 low level of reliability.
 
 Example of Analytics:
-
-
-
-
-The existing reliability categories are retained: High (70 or above), Moderate (40–69), and Low (below 40).
-
-Analytical example: Bunching-focused reliability
+Bunching-focused reliability:
 
 To demonstrate the feature, two analytical scenarios can be compared.
 
-In the baseline scenario, all four dimensions receive equal importance (25% each).
+    -In the baseline scenario, all four dimensions receive equal importance (25% each).
 
-In the second scenario, bus bunching receives greater importance: regularity 15%, punctuality 15%, bunching 50%, and passenger waiting time 20%.
+    -In the second scenario, bus bunching receives greater importance: regularity 15%, punctuality 15%, bunching 50%, and passenger waiting time 20%.
 
-This comparison investigates whether stops with frequent bunching receive substantially different reliability ratings when bunching is prioritized.
-
-Route 66 Grand and Kingsbury (Westbound) provides an example of a poorly performing stop in the baseline analysis, with an overall reliability score of 16.7.
-
-Its component-level metrics can be examined to understand how bunching contributes to its overall rating.
-
+This comparison investigates whether stops with frequent bunching receive substantially different reliability ratings when bunching is prioritized. As noted in Section 2, route 66 Grand and Kingsbury (Westbound) provides an example of a poorly performing stop in the baseline analysis, with an overall reliability score of 16.7, largely due to bus bunching. However, this component score does not tell the user enough about how bunching truely affects the reliability at this stop. This is where this Visualization comes into play. It enables users to see how the four metrics contribute to the score, and specifically to isolate bus bunching variable, so that one can see that as in this case, bus bunching is the main contributor to the lower reliability of this stop and route.
 Comparing the two scenarios makes it possible to identify stops whose reliability classifications remain consistently poor and stops whose rankings are more sensitive to the selected weights.
 
-Usefulness
+Usefulness:
 
-The feature allows users to explore alternative definitions of transit reliability without modifying the underlying observations.
-
-It exposes trade-offs between different dimensions of service quality that would otherwise be hidden by a single fixed composite score.
+The feature allows users to explore alternative definitions of transit reliability without modifying the underlying observations, simply by changing the weights, and since the weights normalize sum to 100, the other weights will adjust as needed. Thus it exposes trade-offs between different dimensions of service quality that would otherwise be hidden by a single fixed composite score.
 
 It also supports stakeholder-oriented analysis. For example, a passenger-focused assessment may prioritize waiting time, whereas an operational assessment may assign greater importance to bunching and headway regularity.
 
-The feature therefore turns the reliability ranking into an interactive analytical model rather than a static visualization.
+As such, this visualization feature therefore turns the reliability ranking into an interactive analytical model rather than a static visualization.
 
 Scenario A: Equal weighting (25% each) We assume that all four dimensions of reliability are equally important. The resulting reliability scores and classifications are as follows:
 <SCREENSHOT>
@@ -391,21 +378,25 @@ Scenario B: Bunching-focused weighting (15%, 15%, 50%, 20%) We assume that bus b
 <SCREENSHOT>
 This comparison shows that Route 66 Grand and Kingsbury (Westbound) remains the lowest-ranked stop in both scenarios, but its score decreases further when bunching is prioritized. Other stops may also shift in ranking depending on how their component scores align with the selected weights.
 
-Limitations
+Limitations:
 
-The selection of weights is subjective and may differ depending on stakeholder priorities.
+        -The selection of weights is subjective and may differ depending on stakeholder priorities.
 
-The dataset contains relatively few observations for some route-stop-direction groups, limiting the reliability and generalizability of individual scores.
+        -The dataset contains relatively few observations for some route-stop-direction groups, limiting the reliability and generalizability of individual scores.
 
-The analysis reflects the available observation period and does not necessarily represent long-term service performance.
+        -The analysis reflects the available observation period and does not necessarily represent long-term service performance.
 
-Composite scores can conceal differences between individual reliability dimensions, so component-level metrics should also be examined.
+        -Composite scores can conceal differences between individual reliability dimensions, so component-level metrics should also be examined.
 
-Adjusting weights changes the evaluation of existing observations; it does not predict future bus performance or simulate changes to actual CTA service.
+        -Adjusting weights changes the evaluation of existing observations; it does not predict future bus performance or simulate changes to actual CTA service.
 
-The scoring thresholds and reliability categories are project-defined rather than official CTA classifications.
+        -The scoring thresholds and reliability categories are project-defined rather than official CTA classifications.
 
 Overall, the interactive reliability model enables sensitivity analysis of CTA bus service quality by allowing users to explore how different operational and passenger-oriented priorities influence the evaluation and ranking of bus stops.
+
+
+
+
 
 REFERENCES:
 The secondary data comes from: Mobility Database (2026), Available at: https://mobilitydatabase.org/feeds/gtfs/mdb-389 Tuesday September 15 ,2026
