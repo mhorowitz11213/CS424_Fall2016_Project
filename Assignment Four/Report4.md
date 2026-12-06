@@ -116,13 +116,13 @@ A legend is also provided denoted the meanings behind the colors and lines can b
 
     
 6) Title: Stop Reliability Ranking
-This visualization helps users answer all four domain questions, ranking the reliability of bus lines --at a specific stop-- while putting the user in control. The graph is a horizontal bar chart, with an x axis that shows a  that is color coded based on Namely, this  visualization was created to enable the user to change weighted parameters, so that users could increase or decrease the importance of a metric, creating a custom ranking that that allows users to see a ranking based on metrics most important to them.
+This visualization helps users answer all four domain questions, ranking the reliability of bus lines --at a specific stop-- while putting the user in control. The graph is a horizontal bar chart, with an x axis that shows a  that is color coded based on Namely, this  visualization was created to enable the user to change weighted parameters, so that users could increase or decrease the importance of a metric, creating a custom ranking that that allows users to see a ranking based on metrics most important to them. 
 Specifically, users are asked to assign a weight to the following metrics:
     -Headway Regularity
     -Punctuality
     -Bus Bunching
     -Passenger wait time
-whose weights sum to one and can be dynamically changed by the user. Once changed, the chart auto updates with a new ranking.
+whose weights sum to one and can be dynamically changed by the user. Once changed, the chart auto updates with a new ranking. By default all lines are shown but users can filter using the dynamic filter section at the bottom of the system.
 Visual Encodings:
     Marks:
     1) Bars
@@ -149,44 +149,44 @@ Interactivity:
         Headway TCQSM--"Transit Capacity and Quality of Service Manual" 
 
 This visualization also includes a legend showing the scores "High", "Moderate", and "Low".
-The purpose of this visualization is to help answer all domain questions while making the answer as customizable to  the user. If users care more
+The purpose of this visualization is to help answer all domain questions while making the answer as customizable to  the user. If users care more about domain question 2--headway--, domain question 4--punctuality--, domain question 3 and 1--bus bunching--, or domain question 4--wait times--, they can change the weight importance for all the elements based on their percieved importance. This makes this visualization particularly strong.
+
+Weight Feature and Formula:
+As mentioned, visualization "Stop Reliability Ranking" uses a weight that sums to one. This weight is calculated by 
+1) Finding R score which is the weighted average of the imputed weights multiplied by scores (the metric/100) and then divides by the sum of the scores
+2) Specific for ontime, there is an extra weight w, which is taking the mean headway times the squared coefficient for the variation of the headway then dividing by two
+See below
+<SCREENSHOT>
+
+Interactive Controls:
+As mentioned, at the bottom of the visualization are the interactive controls. They include:
+Route A
+Route B, which correspond to the two selected routes
+Demographic Measure, which overlays a selected demographic measure onto the the map (Visual Map 1)
+Show N Direction
+Show S Direction
+Show E Direction
+Show W Direction, which have radio boxes that can be turned on to show directions in the tooltip
+Show all stops in target chart
+headway regularity weight
+punctuality weight
+bus bunching weight
+passenger wait time weight, sliders that allow users to decrease or increase importance (see weight feature formula). The bankend ensures that if a slider moves the others agree with the new weight so that the sum of the four weights is always 1
+<SCREENSHOT>
+
+Multiple Visualization:
+This visual analytic system supports six linked interactive visualizations, controlled by the Interactive controls. Each image builds on the next visualization to allow users to both answer all domain questions and explore reliability (see Section Two).
+
+Coordinated Interaction>
+By using the interactive controls at the bottom, all visualizations filter similarly, ensuring that a user can compare two lines easily across the multiple visualizations making it easy to answer domain questions and calculate metrics.
+
+Meaningful Interactions:
+This visual analytic system selected multiple interactions that make it easier to explore the data:
+1) Zooming and panning--this is particularly useful in visualizations 
 
 
-    --NOTE IN ASSIGNMENT THREE--USERS WANTED A CALULATOR. AFTER MAKING THIS VIS WE TESTED IT WITH SOME FRIENDS AND THEY FELT PUTTING THE CALCULATOR HERE WORKED BETTER
-
-    By default shows all lines and stops
-    Formula calculates reliaility and legend shows the cutoff, green yellow red
-    Find formula in discord chat
-    Interactive Tool Tip:
-        Route Stop and Direction
-        CTA Stop ID
-        Rank (of all the stops)--ranks the order of the reliablity
-        Reliability Score
-        Observations--number of buses observed to get this score
-        Average actual headway
-        Average predicted headway
-        Longest actual headway
-        Late buses
-        Early buses
-        On time buses
-        Bunched Headways
-        Average Delay vs prediction
-        Worst Delay
-        Headway TCQSM--"Transit Capacity and Quality of Service Manual" 
 
 
-Interactive Part:
-Controls all visualization
-Demographic toggles are for the map
-The four weight controls are for vis 6 weights
-
-
-SECTION TWO: BUILD YOUR VISUAL ANALYTICS INTERFACE
-
-MULTIPLE VISUALIZATION
--six linked visualizations that are all interactive and controlled by the controls at the bottom
-COORDINATED INTERACTION
--implemented the controls at the bottom of the visual analytic system.
 
 MEANINGFUL INTERACTIONS
 -ZOOMING AND PANNING--look at each individual point (zoom, pan through dragging, double click to reset), 
@@ -199,6 +199,8 @@ MEANINGFUL INTERACTIONS
 NEW FUNCTIONALITY
 -RANKING CHART, which allows users to rank reliablity based on changing the importance of the four metrics--headway adherence, on time performance, bus bunching, and passenger waiting time irregularity (how long they wait for next bus [see equation])
     This is particularly immportant because it allows the user to explore the research question, while looking at the metrics most important to them. They do this by change the relative importance (weights) given to these metrics so they can see reliablity based on their own sense of importance of the features. (see extra credit section)
+
+----NOTE IN ASSIGNMENT THREE--USERS WANTED A CALULATOR. AFTER MAKING THIS VIS WE TESTED IT WITH SOME FRIENDS AND THEY FELT PUTTING THE CALCULATOR HERE WORKED BETTER
 
 INTEGRATED INTERFACE
     -Our controls control all visualization
