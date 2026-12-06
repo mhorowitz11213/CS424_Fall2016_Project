@@ -226,27 +226,54 @@ In previous iterations of the visuals, users could only filter by route or direc
 
 SECTION TWO: INVESTIGATE YOUR DATA AND REPORT FINDINGS
 
-For this section, the group referred back to the original domain questions, and began to work through the visualizations. When 
+For this section, the group referred back to the original domain questions, and began to work through the visualizations. Specifically the four initial domain questions were revisted:
 
+    1) Where and when do buses appear to bunch together?
+    2) Which locations and routes show larger differences between expected and observed service?
+    3) Which routes or locations have the greatest observed variation in bus spacing?
+    4) How accurately does Ventra predict the arrival of the next bus? (Ranking--parameter punctuality weight)
 
+As were the tasks that were formulated during Assignments One and Two:
 
-ANALYTICAL QUESTIONS
-    Going back to domain questions:
-    a) Allowing users to do a direct comparison of lines
-    b) Allowing users to explore reliability based on four metrics
-    c) Allowing users to connect demographic information from map to lines based on metrics to then answer whether or not reliability varies by north south, or east west lines.
-    --THIS ALL TIES BACK TO OUR ORIGINAL RESEARCH QUESTIONS
-    Specifically the system addresses these specific questions:
+    1) Allowing users to do a direct comparison of lines
+    2) Allowing users to explore reliability based on four metrics--headway, punctuality, bus bunching, and wait times
+    3) Allowing users to connect demographic information from map to lines based on metrics to then answer whether or not reliability varies by north south, or east west lines.
+
+These domain questions and tasks were combined to create a final set of research questions for which the group investigated. Namely, the group was interested in better understanding these subset questions:
+    
     1) Do buses that arrive close to their predicted arrival times necessarily provide regular service intervals for passengers?
     2) Are the largest reliability problems in the dataset associated with buses running late, or with buses arriving too close together?
     3) Does service reliability remain consistent across different stops and directions on the same bus route?
     4) Is there an observable relationship between neighborhood socioeconomic conditions and the reliability of CTA bus service at the stops included in the dataset?
 
-    And these questions all tie back to the some of the original questions the group formulated in Assignment One and Two, which were:
-    1) Where and when do buses appear to bunch together?
-    2) Which locations and routes show larger differences between expected and observed service?
-    3) Which routes or locations have the greatest observed variation in bus spacing?
-    4) How accurately does Ventra predict the arrival of the next bus? (Ranking--parameter punctuality weight)
+
+Question One:
+In regards to quesion 1, the group decided to examine a few specific stops to see if on time arrivals really indicate regular service, or if there is a high level of bunching. For this quesion, 900 W Taylor was the stop examined. At 900 W Taylor, Route 157 eastbound showed a pronounced bunching pattern even though the observed buses arrived close to their predicted arrival times. The observations show three buses arriving within approximately four minutes, followed by a 20-minute gap. The comments recorded alongside these observations also describe closely spaced buses and a subsequent service gap. Furthermore, stops in the loop at Clark and Washington and LaSalle and Madison corresponding to Route 56 also showed signs of on time arrivals and bunching.
+
+This was investigated using a two step approach.
+1) The visual analytic system was employed. Bus lines were filtered, and special attention was paid to visualization 4, as this visual is designed primarily to detect bunching. Route 157 in particular was found to have many observations sitting further away from the y=x dotting line, indicating bunching existed.
+2) The raw data was inspected. To confirm the findings, the raw data CSV was inspected, and during that process, comments were read. In particular, it became clear that when exploring the comments that bunching also exists on Rt 56 as well. Returning back to visual 4 in fact confirmed similar findings
+
+<SCREENSHOT>
+
+Interpretation and Limitations:
+This suggests that arrival-time punctuality alone is insufficient to describe passenger-facing service reliability. A bus can arrive close to its predicted time while the spacing between consecutive buses remains highly irregular. The main issue is that while buses observed did arrive on time, when bunching happens subsequent buses may in fact not arrive on time, which can been seen with some of the buses in loop link, 20 and 56. Passengers may therefore experience bunching followed by a longer wait, even when individual arrival-time deviations appear small.
+
+This is what leads to the main limitation. Each of the stops examined had around five-observations at one stop on one route and direction. Therefore, what may have been detected is a pattern in the recorded observations, not a persistent characteristic of Route 157, 20, or 56 throughout its entire service.
+
+
+Question Two:
+In regards to question 2, some stops exhibit severe bunching rather than simply delayed service. 
+
+
+
+
+
+
+
+
+
+
 
 HOW WE USED VISUAL ANALYTIC SYSTEM / SUPPORTING EVIDENCE TO ANSWER THESE QUESTION AND FINDINGS
 -See readme notes
