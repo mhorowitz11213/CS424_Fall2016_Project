@@ -79,7 +79,7 @@ This visual is designed to help answer the domain question regarding headway fre
 <SCREENSHOT>
 
 4) Title: Headway Imbalance and Bunching Dignostic
-This visualization displays the interaction between previous bus times, and actual next bus times, as a scatter plot. There is a dotted y=x line indicating that there is no bunching (bunching happens when buses come too early thus are too close to previous buses, or too late and are too close to the next bus). This visualization allows users to compare two lines at a time to see if bunching happens on either line. Similar to the other visuals, By default this graph shows two routes 8 and 20 but like all other visuals, the lines can be changed using the interactive selector at the bottom of the system. This visualization builds on from visual selected for the survey deployed in Assignment Three.
+This visualization displays the interaction between previous bus times, and actual next bus times, as a scatter plot. There is a dotted y=x line indicating that there is no bunching, with the exception of data points on or near the line but near the origin (bunching happens when buses come too early thus are too close to previous buses, or too late and are too close to the next bus). This visualization allows users to compare two lines at a time to see if bunching happens on either line. Similar to the other visuals, By default this graph shows two routes 8 and 20 but like all other visuals, the lines can be changed using the interactive selector at the bottom of the system. This visualization builds on from visual selected for the survey deployed in Assignment Three.
 Visual Encodings:
     Marks
     A) Circles which show individal bus arrival observationss
@@ -263,7 +263,16 @@ This is what leads to the main limitation. Each of the stops examined had around
 
 
 Question Two:
-In regards to question 2, some stops exhibit severe bunching rather than simply delayed service. 
+In regards to question 2, some stops and routes do show serious reliabilty issues. Using visualization 6, routes and their associated stops were tested, with equal weights, and the group found that route 66 at Grand and Kingsbury westbound received the lowest reliability score in the current ranking: 16.7 out of 100. Thus this line was inspected, as question two is interested in lines that score poorly in reliability. Looking at bus arrival times, the line showed headways of 0, 1, and 0 minutes, which meant all three fell with the CTA's two minute definiton of bunching, and the chart's two minute threshold. Such pattern was cross verified using Visualization 4, showing data near to x-axis. Finally using the tool tip, comments were checked showing that bunching had been noted. For the lowest rated line, 66, it appears that bunching rather than late arriving buses is a bigger issue for reliability.
+
+Similarly, 146 and 147 which also had low reliability scores, 25 and 30 respectively, were also inspected, using a similar process to route 66. Again, these lines showed that bunching rather than lateness appeared to be a larger determinant for low reliability
+<SCREENSHOT>
+
+Interpretation and limitations
+
+The results of this inspection illustrates why counting late arrivals alone may miss important service problems. Bunching often does not appear to be an issue for most passenger as buses arive in rapid succession. However when buses arrive in too close to one another it can create an uneven passenger experience, as it can result in subsequent passengers experiencing longer wait times due to uneven arrival spacing, even when some buses are not classified as late.
+
+However, there are a limited number of observations. The stop associated with route 66 has only three observations, while the 146 and 147 have 8 and 9 observations respectively equally divided between south and north headways. A score based on these few observations is highly sensitive to individual events. The score should be treated as an indication of a possible reliability problem requiring further observation, not proof that this stop consistently experiences the worst service. 
 
 
 
