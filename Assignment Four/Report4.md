@@ -246,7 +246,7 @@ These domain questions and tasks were combined to create a final set of research
     3) Does service reliability remain consistent across different stops and directions on the same bus route?
     4) Is there an observable relationship between neighborhood socioeconomic conditions and the reliability of CTA bus service at the stops included in the dataset?
 
-    
+
 ANALYTICAL PROCESS
 
 Question One:
@@ -294,7 +294,7 @@ INTERPRETATION OF FINDINGS AND LIMITATIONS (INCLUDING QUESTIONS THAT COULD NOT B
 --Lack of capturing time, plus limited geographic scope means that some of the policy implications that we wanted users to explore cannot be thoroughly explored in the visualization
 
 
-SECTION FOUR: DOCUMENT THE EVOLUTION OF YOUR PROJECT
+SECTION THREE: DOCUMENT THE EVOLUTION OF YOUR PROJECT
 
     --I have month by month schedule--
 
@@ -312,9 +312,9 @@ SECTION FOUR: DOCUMENT THE EVOLUTION OF YOUR PROJECT
 
     And we spoke with policy makers in Chicago policy makers -- comptroller of the City -- about what they would want to see in a visual analytic system (since the goal is to help not just CTA users but also policy makers). This led us to the "Stop Reliability Ranking" which we created using his imput and from literature (see citations)
 
-SECTION FIVE: DEVELOPMENT PROCESS AND INDIVIDUAL CONTRIBUTIONS
+SECTION FOUR: DEVELOPMENT PROCESS AND INDIVIDUAL CONTRIBUTIONS
 
-SECTION SIX: EXTRA CREDIT--INTERACTIVE ANALYTICS
+SECTION FIVE: EXTRA CREDIT--INTERACTIVE ANALYTICS
 
     -see Readme for notes
 
