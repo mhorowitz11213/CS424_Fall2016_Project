@@ -79,7 +79,7 @@ This visual is designed to help answer the domain question regarding headway fre
 <SCREENSHOT>
 
 4) Title: Headway Imbalance and Bunching Dignostic
-This visualization displays the interaction between previous bus times, and actual next bus times, with a dotted y=x line indicating that there is no bunching (bunching happens when buses come too early thus are too close to previous buses, or too late and are too close to the next bus). This visualization allows users to compare two lines at a time to see if bunching happens on either line. Similar to the other visuals, By default this graph shows two routes 8 and 20 but like all other visuals, the lines can be changed using the interactive selector at the bottom of the system. This visualization builds on from visual selected for the survey deployed in Assignment Three.
+This visualization displays the interaction between previous bus times, and actual next bus times, as a scatter plot. There is a dotted y=x line indicating that there is no bunching (bunching happens when buses come too early thus are too close to previous buses, or too late and are too close to the next bus). This visualization allows users to compare two lines at a time to see if bunching happens on either line. Similar to the other visuals, By default this graph shows two routes 8 and 20 but like all other visuals, the lines can be changed using the interactive selector at the bottom of the system. This visualization builds on from visual selected for the survey deployed in Assignment Three.
 Visual Encodings:
     Marks
     A) Circles which show individal bus arrival observationss
@@ -182,19 +182,20 @@ By using the interactive controls at the bottom, all visualizations filter simil
 
 Meaningful Interactions:
 This visual analytic system selected multiple interactions that make it easier to explore the data:
-1) Zooming and panning--this is particularly useful in visualizations 
+1) Zooming and panning--the visualizations in this visual system allow for zooming, pan by dragging, and double click to reset
+2) Tool Tips, as noted many of the visualizations have a tool tip, which allows users to see specific values without guessing
+3) Analytical tools, the stop reliablity ranking supports not only ranking but alos the ability to calculate aggregate values such as mean and median per bus line.
+4) Filtering, through either the use of the interactive control or through clicking lines in line graphs or on the map, as well as boxes in box chart graphs to filter out lines of interest.
+5) Overlay Filering, allows users to select a variety of demographic data onto the map and can help users the interplay between socioeconomic indicators and bus statistics.
+Interactions 3-5 are all calculated on demand, based on user filtering
+
+New Functionality
+For this assignment, the group added the ranking chart, visualization 6. This chart is key not only because it allows users to explore reliability based on a weighted importance of the four metrics, headway regularity, punctuality, bus bunching, and passenger wait time, but it also calculates the mean and median values which are displayed via the tool tip. This is key because findings from the survey in Assignment Three showed users struggled to calculate these values when shown Visualization 4, the visualization tested in Assignment Three, especially when there are outliers. From the results of the survey with users, the group wanted to add fields in that calculated these metrics. After discussing this with some participants, rather than put a calculator in Visualization 4, the group decided to add it to Visualization 6, so that visualization 4 remained a simple scatter plot that showed distributions of bus bunching, while Visualization 6 could act not only as an ranking tool, but as a full analytic tool also.
+<SCREENSHOT WITH TOOLTIPS> 
 
 
 
 
-
-MEANINGFUL INTERACTIONS
--ZOOMING AND PANNING--look at each individual point (zoom, pan through dragging, double click to reset), 
--TOOL TIPS--tool tips--these are in all interactions, let you see all of the specific data so no guessing.
--ANALYTICAL TOOLS--ranking visualization, that allows people to see direct computations of aggregated values per line, through filtering and changing importance values
--FILTERING--allows users to filter up to lines for all visualizations
--OVERLAY FILTERING--allows user to see demographic info in the map, which can help users understand the interplay between bus arrivals and socio economic indicators, which is one of our research questions
-    --Last three are details on demand (including analytical calculator)
 
 NEW FUNCTIONALITY
 -RANKING CHART, which allows users to rank reliablity based on changing the importance of the four metrics--headway adherence, on time performance, bus bunching, and passenger waiting time irregularity (how long they wait for next bus [see equation])
