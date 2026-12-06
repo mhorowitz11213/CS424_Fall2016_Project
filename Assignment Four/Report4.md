@@ -318,4 +318,22 @@ SECTION FIVE: EXTRA CREDIT--INTERACTIVE ANALYTICS
 
     -see Readme for notes
 
+REFERENCES:
+Kittelson & Associates et al. (2013). Transit Capacity and Quality of Service Manual, 3rd ed. TCRP Report 165. Transportation Research Board. National Academies Press.
+
+Trompet, M., Liu, X., & Graham, D. J. (2011). Development of key performance indicator to compare regularity of service between urban bus operators. Transportation Research Record, 2216, 33–41. TRID.
+
+Furth, P. G., & Muller, T. H. J. (2006). Service reliability and hidden waiting time. Transportation Research Record, 1955, 79–87. TRID.
+
+Osuna, E. E., & Newell, G. F. (1972). Control strategies for an idealized public transportation system. Transportation Science, 6(1), 52–72. RePEc.
+
+Feng, W., & Figliozzi, M. A. (2015). Empirical analysis of bus bunching characteristics based on bus AVL/APC data. 94th Annual Meeting of the Transportation Research Board. PDXScholar.
+
+TransitCenter. Your bus is on time. What does that even mean? TransitCenter.
+
+Nardo, M., et al. (2008). Handbook on Constructing Composite Indicators: Methodology and User Guide. OECD/JRC. European Commission JRC.
+
+
+
+
 
