@@ -115,7 +115,7 @@ A legend is also provided denoted the meanings behind the colors and lines can b
 <SCREENSHOT>
 
     
-6) Title: Stop Reliability Ranking
+6) Title: Stop Reliability Ranking--Section Five has greater detail on this visual
 This visualization helps users answer all four domain questions, ranking the reliability of bus lines --at a specific stop-- while putting the user in control. The graph is a horizontal bar chart, with an x axis that shows a  that is color coded based on Namely, this  visualization was created to enable the user to change weighted parameters, so that users could increase or decrease the importance of a metric, creating a custom ranking that that allows users to see a ranking based on metrics most important to them. 
 Specifically, users are asked to assign a weight to the following metrics:
     -Headway Regularity
@@ -338,39 +338,23 @@ Finally, journals were read to anchor the research.
 
 SECTION FOUR: DEVELOPMENT PROCESS AND INDIVIDUAL CONTRIBUTIONS
 
+As the project evolved, each team member took ownership of aspect of the project while still working as a team to ensure that the project could come to completion. Throughout the semester the team met twice a week on Discord to discuss the work, talk about what needed to be done, and what was outstanding.
+To be efficient, the ownership of the project when as such: 
+        1) Matthew Horowitz--Data Collection, Data Analysis and Jupyter Notebook, data insights, and data research including City of Chicago and Chicago Transit Authority Metrics, preparation and editing report
+        2) Kaya (Shambhawi) Sharma--Data collection, Curio and Vega-Lite coding, writing parts of report, and formatting.
+        3) Mahd Rai-- Data collection
+    Coding was done by Matt and Kaya together. While Matt was responsible for data science coding and Kaya for Curio and Vega-Lite, the coding was done while on Discord, so that both could contribute. Matt was responsible for pushing data science code and report markdown to GitHub while Kaya was responsible for pushing visualization code and report markdown to GitHub.
+    All three team members worked on iterative designs as a team.
+    This can all be verified by clicking the history tab on GitHub and through screenshots:
+    <SCREENSHOT>
+
+SECTION FIVE: EXTRA CREDIT--ADVANCED INTERACTIVE ANALYTICS
+The interactive advanced analytics used in this visual system comes from Visual 6. This visualization introduces an interactive, weighted reliability model that allows users to investigate how different definitions of bus service quality affect the reliability rankings of Chicago CTA bus stops. The feature addresses the question: How sensitive are bus-stop reliability rankings to different definitions of service quality? As mentioned in Section One, the key aspect to this visualization is that it allows users to control the dimensions of reliablity that are of importance, thus giving users a more custom rankign of reliability. Specifically, the features users can weight include: Headway regularity, based on variability in observed versus predicted headways, On-time performance, based on the proportion of observations within the accepted arrival window, Bus bunching, based on the proportion of observed headways that are not two minutes or less, Passenger waiting time, based on estimated waiting-time inflation caused by irregular headways. These scores are run by 4 interactive range sliders were added using Vega-Lite parameter bindings. Each slider controls the relative importance of one reliability dimension, with these scores normalized between 0-100. And since these weights are normalzied by their sum, users can independly adjust the sliders while the model autmoatically calculates their relative contributions, and the other weights are adjusted as well. Finally these scores are classified as follows: 70 + high level of reliability, 40- 69, moderate level of reliability, less than 40 low level of reliability.
+
+Example of Analytics:
 
 
-SECTION FIVE: EXTRA CREDIT--INTERACTIVE ANALYTICS
 
-    SECTION 5: Advanced Analytics or AI Integration Analytical objective
-
-The advanced analytics feature introduces an interactive, weighted reliability model that allows users to investigate how different definitions of bus service quality affect the reliability rankings of Chicago CTA bus stops.
-
-The feature addresses the question: How sensitive are bus-stop reliability rankings to different definitions of service quality?
-
-Rather than assuming that all dimensions of reliability are equally important, users can adjust the relative importance of four dimensions: headway regularity, on-time performance, bus bunching, and passenger waiting time.
-
-Implementation
-
-The feature was implemented directly within the existing Vega-Lite specification in Curio.
-
-Four interactive range sliders were added using Vega-Lite parameter bindings. Each slider controls the relative importance of one reliability dimension.
-
-The underlying component scores were already calculated in the existing analytical pipeline. These include:
-
--- Headway regularity, based on variability in observed versus predicted headways.
-
--- On-time performance, based on the proportion of observations within the accepted arrival window.
-
--- Bus bunching, based on the proportion of observed headways that are not two minutes or less.
-
--- Passenger waiting time, based on estimated waiting-time inflation caused by irregular headways.
-
-The four component scores are combined using a normalized weighted-average formula to produce an overall reliability score between 0 and 100.
-
-The weights are normalized by their sum, meaning that users can independently adjust the sliders while the model automatically calculates their relative contributions.
-
-Whenever a slider changes, Vega-Lite recalculates the overall reliability scores. The stop rankings and reliability classifications are consequently updated.
 
 The existing reliability categories are retained: High (70 or above), Moderate (40–69), and Low (below 40).
 
