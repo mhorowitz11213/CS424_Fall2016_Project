@@ -249,7 +249,7 @@ These domain questions and tasks were combined to create a final set of research
 
 ANALYTICAL PROCESS
 
-Question One:
+Findings from Question One:
 In regards to quesion 1, the group decided to examine a few specific stops to see if on time arrivals really indicate regular service, or if there is a high level of bunching. For this quesion, 900 W Taylor was the stop examined. At 900 W Taylor, Route 157 eastbound showed a pronounced bunching pattern even though the observed buses arrived close to their predicted arrival times. The observations show three buses arriving within approximately four minutes, followed by a 20-minute gap. The comments recorded alongside these observations also describe closely spaced buses and a subsequent service gap. Furthermore, stops in the loop at Clark and Washington and LaSalle and Madison corresponding to Route 56 also showed signs of on time arrivals and bunching.
 
 This was investigated using a two step approach.
@@ -264,7 +264,7 @@ This suggests that arrival-time punctuality alone is insufficient to describe pa
 This is what leads to the main limitation. Each of the stops examined had around five-observations at one stop on one route and direction. Therefore, what may have been detected is a pattern in the recorded observations, not a persistent characteristic of Route 157, 20, or 56 throughout its entire service.
 
 
-Question Two:
+Findings From Question Two:
 In regards to question 2, some stops and routes do show serious reliabilty issues. Using visualization 6, routes and their associated stops were tested, with equal weights, and the group found that route 66 at Grand and Kingsbury westbound received the lowest reliability score in the current ranking: 16.7 out of 100. Thus this line was inspected, as question two is interested in lines that score poorly in reliability. Looking at bus arrival times, the line showed headways of 0, 1, and 0 minutes, which meant all three fell with the CTA's two minute definiton of bunching, and the chart's two minute threshold. Such pattern was cross verified using Visualization 4, showing data near to x-axis. Finally using the tool tip, comments were checked showing that bunching had been noted. For the lowest rated line, 66, it appears that bunching rather than late arriving buses is a bigger issue for reliability.
 
 Similarly, 146 and 147 which also had low reliability scores, 25 and 30 respectively, were also inspected, using a similar process to route 66. Again, these lines showed that bunching rather than lateness appeared to be a larger determinant for low reliability
@@ -276,6 +276,28 @@ The results of this inspection illustrates why counting late arrivals alone may 
 
 However, there are a limited number of observations. The stop associated with route 66 has only three observations, while the 146 and 147 have 8 and 9 observations respectively equally divided between south and north headways. A score based on these few observations is highly sensitive to individual events. The score should be treated as an indication of a possible reliability problem requiring further observation, not proof that this stop consistently experiences the worst service. 
 
+Findings From Question Three:
+Reliability can differ substantially between stops on the same route. Turning once again to the Reliability Ranking Visualization, Visual 5 and 6, routes were inspected to see if there were heavy variations between reliability when looking at directions, and statistics. For example, route 36 at Broadway and Granville was inspected was inspected and found to have Southbound headways of around 19-21 minutes between buses, with the five recorded headways being 20, 19, 21, 20, and 20 minutes, outside of the 10 minute program the CTA has enacted but still within the -1 to +5 minute range based on Ventra predictions. However, northbound buses showed quite a different reliabilty, with 3–10 minutes between buses, and five recorded headways: 10, 9, 3, 4, and 6 minutes, with two of the five arrivals were more than five minutes early relative to the predicted time. Here the southbound buses showed consistent spacing while northbound buses frequently deviated from predicted arrival times. This suggests that there can be great variation between reliability metrics on the same line, depending on either direction or stop.
+<SCREENSHOT>
+
+
+Limitations:
+However, it is important to note that these observations came from different stops in different directions at different time periods. As such, we cannot make firm conclusions at to whether or not bus reliability does vary heavily based on stop or direction without a substantially larger dataset, that can account for direction, stop location, traffic conditions, scheduling, or another factors. Each group also contains only five observations, and thus with more data and more observations collected across comparable times, perhaps a connection can be drawn. For now, more observations would be needed to establish a persistent difference.
+
+Findings From Question Four:
+Using the visualization, it appears that yes, there is a concentration of lowest reliability stops concentrated in areas with economic hardship, though it is important to note that it is not consistent across all stops in hardship zones. To investigate this further, the group used Visual 1 and 6. Visual 6 was used to find the lowest ranked buses, using equal weights, while Visual 1's demographic overlay was turned on so that the lowest and highest ranked stops from Visual 6 could be found on the map in Visual 1, and then using the tool tip, socioeconomic indicator hardship scores for the community zone these stops were located in could be examined. Specifically, the group found:
+    The lowest-ranked stop, out of 22, Route 66, with a 17 out of 100, at Grand and Kingsbury westbound, is located in a community area with a hardship score of 1.0, which is above the citywide average of 43.9.
+    The fifth-lowest stop, out of 22, Route 157, score of 34 out of 100, at Taylor and Halsted westbound, is located in a community area with a hardship score of 15.0, which is below the citywide average.
+    The highest-ranked stop, Route 157, with a perfect 100, at 900 W Taylor eastbound, is located in a community area with a hardship score of 15.0, which is also below the citywide average.
+    The lowest-ranked stop is located in a community area with a poverty rate of 12.9%, which is below the citywide average of 16.8%. The second-lowest stop is located in a community area with a poverty rate of 20.6%, which is above the citywide average. The highest-ranked stop is located in a community area with a poverty rate of 20.6%, which is also above the citywide average.
+<SCREENSHOT>
+Limitations:
+It is important to note that there are a differences between reliability scores with high and low harship scores. Its is also important to note that there is significant variation in bus stop reliability in the same community area. For example, Route 157 at 900 W Taylor eastbound and westbound are located in the same community area, but they received very different reliability scores. As such, without more data, it cannot be confirmed that there is a clear pattern between the reliability scores and the poverty rate of the community areas, though investigations done by the team show some define probable patterns.
+
+Further Limitations:
+Given the time period in which data could be collected, and given the nearly hour and half it takes to collect 5-8 observations, the dataset used in this visual system is still too small. In particular, the group hoped to also look at time patterns, especially given the role rush hour might play, since each bus line selected is part a network that moves passengers into the Loop. Similarly, the group was unable to collect observations from enough lines, and as such domain questions related to demographics, especially reliability differences between NS and EW buses cannot be fully confirmed without greater geographic spread of data points. The data collected and presented up to now is the best most robust dataset that could be collected given logistical constraints on members.
+
+SECTION THREE: DOCUMENT THE EVOLUTION OF YOUR PROJECT
 
 
 
@@ -286,12 +308,14 @@ However, there are a limited number of observations. The stop associated with ro
 
 
 
-HOW WE USED VISUAL ANALYTIC SYSTEM / SUPPORTING EVIDENCE TO ANSWER THESE QUESTION AND FINDINGS
--See readme notes
 
-INTERPRETATION OF FINDINGS AND LIMITATIONS (INCLUDING QUESTIONS THAT COULD NOT BE SUPPORTED BY VISUALIZATION)
--see readme notes
---Lack of capturing time, plus limited geographic scope means that some of the policy implications that we wanted users to explore cannot be thoroughly explored in the visualization
+
+
+
+
+
+
+
 
 
 SECTION THREE: DOCUMENT THE EVOLUTION OF YOUR PROJECT
