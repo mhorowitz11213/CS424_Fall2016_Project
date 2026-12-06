@@ -299,6 +299,18 @@ Given the time period in which data could be collected, and given the nearly hou
 
 SECTION THREE: DOCUMENT THE EVOLUTION OF YOUR PROJECT
  
+ SEPTEMBER:
+ In September, the group began work on the project. Looking to visualize data that could have an impact, team members started to look at the big issues facing Chicago. Bus reliability has been in the news for the past few years, with issues relating to ghost buses, poor reliability, and unsteady service being top complaints. WIth this in mind, the team decided to create a visualization that supported the discovery of underlying bus reliability patterns.
+ By September 15th, the Group met on Discord chat to discuss some general domain questions, which centered around detecting ghost buses, delays, and headways.
+ Between Septembe 21 to 29 each team member collected 8 to 10 pilot samples with data points including bus arrival times, predicted ventra times, and the delta times of previous and next arriving buses. Work was split so that Matt covered buses in the greater downtown area, Kaya covered northside buses, and Mahd covered East West Buses near campus.
+ By the last week of September, the domain questions were codified.
+ OCTOBER:
+ In the first week of October, each team member produced three sketches, half supporting one to two tasks per visualization, and the other half supporting many more tasks. The first report was crafted.
+ After submitting the first report, the team met again on Discord and talked about refining questions. More emphasis was placed on differences between North South and East West buses with the understanding that the wealthier north side may be variably different from buses coming from the westside.
+ Data collection continued, but only on bus lines that followed a NS or EW trajectory and went into the loop. The team collected data up until late October, just around the time Assignment Two was due; the team recorded 102 records.
+ At this time, Matt and Kaya began looking for secondary data to support the map visualization, finding that City of Chicago produced census data worked best for this visualization. 
+ Data cleaning then began and was wrapped up by October 18, with any missing values handled so that the data could be put into the intial visualizations created.
+ Data exploration was also conducted to determine any skewed or missing data, distributions including 
 
 
 
@@ -343,6 +355,12 @@ SECTION FIVE: EXTRA CREDIT--INTERACTIVE ANALYTICS
     -see Readme for notes
 
 REFERENCES:
+The secondary data comes from: Mobility Database (2026), Available at: https://mobilitydatabase.org/feeds/gtfs/mdb-389 Tuesday September 15 ,2026
+
+https://data.cityofchicago.org/Community-Economic-Development/Socioeconomically-Disadvantaged-Areas/2ui7-wiq8/about_data CITY OF CHICAGO DATA
+
+https://data.cityofchicago.org/Health-Human-Services/Census-Data-Selected-socioeconomic-indicators-in-C/kn9c-c2s2/about_data Covers up to 2012. This data will be cross checked with news articles. US CENSUS DATA
+
 Kittelson & Associates et al. (2013). Transit Capacity and Quality of Service Manual, 3rd ed. TCRP Report 165. Transportation Research Board. National Academies Press.
 
 Trompet, M., Liu, X., & Graham, D. J. (2011). Development of key performance indicator to compare regularity of service between urban bus operators. Transportation Research Record, 2216, 33–41. TRID.
