@@ -204,7 +204,25 @@ As noted before, there are two main aspects to the visual system that support fu
     e) Finally the user gets to the bottom of the system and sees visualization 6, the stop reliability ranking. Here the user works with the most sophisticated visualization. Users are able to rank stops based on four metrics. They give their own importance to each, and a such this visualiation is not only the most customizable, but supports the greatest number of hypothesis generation and answer domain questions. In addition, caluclations such as mean and median can be created based on user filtering, thus introducing users to the most interactive visualization in the entire visual analytic system.
 
 Implementation:
-The visualizations were coded and can be run through the GitHub version of Curio.
+The visualizations were coded and can be run through the GitHub version of Curio. Code was written in Vega-Lite, which enabled reusing some of the code from Assignment Three. In particular, this visualization system implemented analytical calculations using Vega-Lite transformations, including:
+    Filtering.
+    Calculated fields.
+    Aggregations.
+    Grouping by route, stop, and direction.
+    Ranking.
+    Conditional color encoding.
+    Incorporated geographic data layers for the Chicago city boundary, community areas, and CTA route geometries.
+    Used shared parameters to coordinate route and direction filters across the interface.
+    Implemented tooltips for observation-level and stop-level details.
+
+Evaluation Driven Refinement:
+
+Along with the inclusion of calculating metrics, the group also added two more refinments to the final visual system:
+1) Improving stop-level comparison and interpretability
+Assignment Three introduced Visualization 4, "Headway Imbalance and Bunching Diagnostic", but this visualization only supported visualizing the interplay between previous and next arrivals by scatter plot. For this assignment Visualization 5 and 6 were created to allow users to directly see which lines met targets, and had the greatest reliability without the need to interpret a scatter plot. Thus, before this assignment, users could compare counts of buses meeting or missing the target,whereas currently users can compare stops using a multidimensional reliability measure and investigate the factors contributing to their scores.
+2) Improving exploration and navigation
+In previous iterations of the visuals, users could only filter by route or direction. Now, zooming and panning across the visualizations has been added along with double-click resets. Users are no longer restricted to exploring through filtering and hovering alone, but can also navigate through zoom and panning subsets of the data.
+
 
 SECTION TWO: INVESTIGATE YOUR DATA AND REPORT FINDINGS
 
