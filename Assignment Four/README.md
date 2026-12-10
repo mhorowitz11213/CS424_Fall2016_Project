@@ -1,3 +1,23 @@
+In this Assignment Four folder find the following:
+1. Data Second Assigment
+    -CleanedData-10-18-26.csv
+    -DataPhase2Horowitz.xlsx
+    -DataPhase2Rai.xlsx
+    -DataPhase2Sharma.xlsx
+2. Extra Credit
+    -Chicago Bus Transit Reliablity
+3. Final Application
+    -Chicago Bus Transit Reliablity
+4. Screenshots
+    -Curio
+    -Associated Screenshots
+5. Secondary Data
+6. README file
+7. Report4.md
+
+
+
+
     How to run:
     Step 1: Open terminal and navigate to curio directory (git version)
 ![Screenshot of terminal](Screenshots/Curio/Terminal.png)
