@@ -211,7 +211,7 @@ For this assignment, the group added the ranking chart, visualization 6. This ch
 ![Figure 13](Screenshots/Fig_13.png)
 ![Figure 14](Screenshots/Fig_14.png)
 
-Complete inteface:
+Complete interface:
 ![Figure 16](Screenshots/Fig_16.png)
 ![Figure 17](Screenshots/Fig_17.png)
 ![Figure 18](Screenshots/Fig_18.png)
