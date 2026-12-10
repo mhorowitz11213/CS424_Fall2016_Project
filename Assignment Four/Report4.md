@@ -384,27 +384,32 @@ To be efficient, the ownership of the project when as such:
     This can all be verified by clicking the history tab on GitHub and through screenshots:
 
 Assignment One:
+
 ![GitHub Screenshot](Screenshots/Fig_23.png)
 ![GitHub Screenshot](Screenshots/Fig_24.png)
 ![GitHub Screenshot](Screenshots/Fig_25.png)
 ![GitHub Screenshot](Screenshots/Fig_26.png)
 
 Assignment Two:
+
 ![GitHub Screenshot](Screenshots/Fig_27.png)
 ![GitHub Screenshot](Screenshots/Fig_28.png)
 ![GitHub Screenshot](Screenshots/Fig_29.png)
 ![GitHub Screenshot](Screenshots/Fig_30.png)
 
 Assignment Three:
+
 ![GitHub Screenshot](Screenshots/Fig_31.png)
 ![GitHub Screenshot](Screenshots/Fig_32.png)
 ![GitHub Screenshot](Screenshots/Fig_33.png)
 
 Assignment Four:
+
 ![GitHub Screenshot](Screenshots/Fig_21.png)
 ![GitHub Screenshot](Screenshots/Fig_22.png)
 
 SECTION FIVE: EXTRA CREDIT--ADVANCED INTERACTIVE ANALYTICS
+
 The interactive advanced analytics used in this visual system comes from Visual 6. This visualization introduces an interactive, weighted reliability model that allows users to investigate how different definitions of bus service quality affect the reliability rankings of Chicago CTA bus stops. The feature addresses the question: How sensitive are bus-stop reliability rankings to different definitions of service quality? As mentioned in Section One, the key aspect to this visualization is that it allows users to control the dimensions of reliablity that are of importance, thus giving users a more custom rankign of reliability. Specifically, the features users can weight include: Headway regularity, based on variability in observed versus predicted headways, On-time performance, based on the proportion of observations within the accepted arrival window, Bus bunching, based on the proportion of observed headways that are not two minutes or less, Passenger waiting time, based on estimated waiting-time inflation caused by irregular headways. These scores are run by 4 interactive range sliders were added using Vega-Lite parameter bindings. Each slider controls the relative importance of one reliability dimension, with these scores normalized between 0-100. And since these weights are normalzied by their sum, users can independly adjust the sliders while the model autmoatically calculates their relative contributions, and the other weights are adjusted as well. Finally these scores are classified as follows: 70 + high level of reliability, 40- 69, moderate level of reliability, less than 40 low level of reliability.
 
 Example of Analytics:
@@ -458,6 +463,7 @@ Overall, the interactive reliability model enables sensitivity analysis of CTA b
  
 
 REFERENCES:
+
 The secondary data comes from: Mobility Database (2026), Available at: https://mobilitydatabase.org/feeds/gtfs/mdb-389 Tuesday September 15 ,2026
 
 https://data.cityofchicago.org/Community-Economic-Development/Socioeconomically-Disadvantaged-Areas/2ui7-wiq8/about_data CITY OF CHICAGO DATA
