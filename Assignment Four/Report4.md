@@ -36,15 +36,15 @@ In terms of interactivity:
             -Stop Id
             -CTA Stop ID
             -Intersection/Stop Name
-    C) Furthermore, there is the ability at the vottom of the visualization to overlay demographic data, provided by the City of Chicago called "Census Data - Select socioeconomic indicators in Chicago, 2008-2012" (Assignment Two):
+    C) Furthermore, there is the ability at the bottom of the visualization to overlay demographic data, provided by the City of Chicago called "Census Data - Select socioeconomic indicators in Chicago, 2008-2012" (Assignment Two):
             -Community zone
             -Percent of Housing Crowded
             -Percent of Households below Poverty
             -Percent aged 25+ without a high school diploma
             -Percent Aged Under 18, Over 64 Census Data
             -Per capita income
-            -Hardship Inded
-        Should a user choose ot overlay demographic data, the tool tip will also show: Community Area, demographic data, and poverty measure This helps user better visualization the interplay between bus line reliability and poverty, one of the domain questions the visual analytic system aims to answer (see Section Three).
+            -Hardship Index
+        Should a user choose to overlay demographic data, the tool tip will also show: Community Area, demographic data, and poverty measure This helps user better visualization the interplay between bus line reliability and poverty, one of the domain questions the visual analytic system aims to answer (see Section Three).
 There is also a legend that shows bus lines.
 <SCREENSHOT>
 
